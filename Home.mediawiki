@@ -1,0 +1,8 @@
+Welcome to the spark-es-aws wiki!
+
+== Overview ==
+
+Collection of useful info. Mostly random notes.
+
+=== Links ===
+* [https://www.youtube.com/watch?v=afy4PkSJuzk| Using Spark and Elasticsearch - Youtube]
